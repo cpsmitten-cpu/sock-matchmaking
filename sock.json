@@ -1,0 +1,102 @@
+[
+  {
+    "id": 101,
+    "name": "Barnaby",
+    "material": "Merino Wool Blend",
+    "type": "Hiking / Outdoor",
+    "age": "2 years (seasoned)",
+    "location": "Denver, CO",
+    "bio": "Rugged, durable, and afraid of nothing except bleach. I lost my partner on a trail in the Rockies. Looking for someone who can handle moisture-wicking conversations and isn't afraid of a little mud.",
+    "stats": {
+      "elasticity": 85,
+      "thread_count": 400,
+      "warmth_rating": 9.5,
+      "breathability": 7.0
+    },
+    "preferences": {
+      "seeking": "Another heavy wool or thick cotton blend.",
+      "turn_offs": "Silk liners, ankle socks, and fabric softeners."
+    },
+    "image_url": "images/sock-wool.jpg"
+  },
+  {
+    "id": 102,
+    "name": "Silvia",
+    "material": "100% Mulberry Silk",
+    "type": "Luxury Liner",
+    "age": "4 months",
+    "location": "Manhattan, NY",
+    "bio": "I am high maintenance, and I am worth it. Hand-wash only. If you have ever touched a tumble dryer, swipe left. I need a partner who understands the finer things in life and won't snag my threads.",
+    "stats": {
+      "elasticity": 40,
+      "thread_count": 1200,
+      "warmth_rating": 3.0,
+      "breathability": 10.0
+    },
+    "preferences": {
+      "seeking": "Cashmere or high-end dress sock.",
+      "turn_offs": "Velcro, rough heels, and discount detergents."
+    },
+    "image_url": "images/sock-silk.jpg"
+  },
+  {
+    "id": 103,
+    "name": "Chad",
+    "material": "Cotton / Spandex Mix",
+    "type": "Athletic Ankle",
+    "age": "1 year",
+    "location": "Austin, TX",
+    "bio": "Here for a good time, not a long time. I live in the gym bag. I'm a little stretched out at the top, but my heel support is still elite. Let's get sweaty.",
+    "stats": {
+      "elasticity": 98,
+      "thread_count": 200,
+      "warmth_rating": 4.0,
+      "breathability": 8.5
+    },
+    "preferences": {
+      "seeking": "Anything with a logo.",
+      "turn_offs": "Dress socks (too stiff), wool (too itchy)."
+    },
+    "image_url": "images/sock-gym.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Mr. Jingles",
+    "material": "Polyester / Acrylic",
+    "type": "Novelty Holiday",
+    "age": "5 Decembers",
+    "location": "North Pole (Storage Bin)",
+    "bio": "I only come out once a year, but I bring the party. I have a small bell attached to my cuff. My partner got lost in the wrapping paper incident of '23. I'm lonely 11 months of the year.",
+    "stats": {
+      "elasticity": 20,
+      "thread_count": 150,
+      "warmth_rating": 8.0,
+      "breathability": 1.0
+    },
+    "preferences": {
+      "seeking": "Another holiday sock or a very patient thermal.",
+      "turn_offs": "Summer, sandals, and minimalism."
+    },
+    "image_url": "images/sock-xmas.jpg"
+  },
+  {
+    "id": 105,
+    "name": "Reginald",
+    "material": "Scottish Lisle Cotton",
+    "type": "Formal Dress",
+    "age": "3 years",
+    "location": "London, UK",
+    "bio": "I am strictly professional. Over-the-calf fit. I enjoy polished leather shoes and board meetings. I am looking for a partner with structural integrity and a lack of holes.",
+    "stats": {
+      "elasticity": 60,
+      "thread_count": 800,
+      "warmth_rating": 5.0,
+      "breathability": 6.0
+    },
+    "preferences": {
+      "seeking": "Argyle or Solid Black.",
+      "turn_offs": "Slouching and casual Fridays."
+    },
+    "image_url": "images/sock-dress.jpg"
+  }
+]
