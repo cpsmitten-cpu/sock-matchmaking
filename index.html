@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sock Matchmaking Agency | Find Your Sole Mate</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- RESET & VARIABLES --- */
+        :root {
+            --color-bg: #0a0a0a; /* Void Black */
+            --color-text: #f0f0f0; /* Cotton White */
+            --color-accent: #e63946; /* Romance Red */
+            --color-secondary: #2a2a2a; /* Lint Grey */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3 {
+            font-family: var(--font-serif);
+            font-weight: 700;
+        }
+
+        h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1rem; }
+        h2 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-accent); }
+        h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+        p { font-weight: 300; font-size: 1.1rem; color: #ccc; }
+
+        .italic { font-style: italic; }
+        .center-text { text-align: center; }
+
+        /* --- UTILITY & LAYOUT --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            border: 1px solid var(--color-text);
+            color: var(--color-text);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            margin-top: 1.5rem;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--color-text);
+            color: var(--color-bg);
+        }
+
+        .btn-accent {
+            background-color: var(--color-accent);
+            border-color: var(--color-accent);
+        }
+
+        .btn-accent:hover {
+            background-color: transparent;
+            color: var(--color-accent);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1552664682-273614272186?q=80&w=2070&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* --- PHILOSOPHY SECTION --- */
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .philosophy-img {
+            width: 100%;
+            height: 400px;
+            background-color: var(--color-secondary);
+            background-image: url('https://images.unsplash.com/photo-1595341888016-a392ef81b7de?q=80&w=2079&auto=format&fit=crop'); /* Placeholder shoes/socks */
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+        }
+
+        /* --- HOW IT WORKS --- */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            background: var(--color-secondary);
+            padding: 2rem;
+            border: 1px solid #333;
+            transition: transform 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--color-accent);
+        }
+
+        .step-number {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: rgba(255,255,255,0.1);
+            line-height: 1;
+        }
+
+        /* --- TESTIMONIAL --- */
+        .testimonial {
+            background-color: var(--color-text);
+            color: var(--color-bg);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .testimonial p { color: #333; font-size: 1.5rem; font-family: var(--font-serif); }
+        .testimonial cite { display: block; margin-top: 1rem; font-style: normal; font-weight: 600; color: var(--color-accent); }
+
+        /* --- PRICING --- */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pricing-card {
+            border: 1px solid #333;
+            padding: 3rem 2rem;
+            text-align: center;
+            transition: 0.3s;
+        }
+        
+        .pricing-card.featured {
+            border: 1px solid var(--color-accent);
+            background: rgba(230, 57, 70, 0.05);
+        }
+
+        .price {
+            font-size: 3rem;
+            font-family: var(--font-serif);
+            margin: 1rem 0;
+            display: block;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            border-top: 1px solid #333;
+            padding: 3rem 0;
+            text-align: center;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- MOBILE --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .philosophy-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <h3>THE SOCK MATCHMAKING AGENCY</h3>
+            <h1>FIND YOUR<br>SOLE MATE.</h1>
+            <p>The dryer took your partner. We find you a better one.</p>
+            <a href="#pricing" class="btn btn-accent">Begin Matching</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-text">
+                    <h2>COMPATIBILITY IS MORE THAN THREAD COUNT.</h2>
+                    <p>Traditional sock pairing demands sameness. But does a heavy wool sock really want another heavy wool sock? Or does it crave the cooling embrace of a bamboo blend?</p>
+                    <br>
+                    <p>Our proprietary <strong>Fabric Friction Algorithm™</strong> analyzes elasticity, weave density, and aesthetic polarity to find the romance your foot deserves.</p>
+                </div>
+                <div class="philosophy-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: #0f0f0f;">
+        <div class="container">
+            <div class="center-text">
+                <h2>THE PROCESS</h2>
+                <p>From single and static-y to happily paired.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>The Scan</h3>
+                    <p>You ship us your single sock. We create a high-fidelity 3D scan of its heel, toe, and elastic band to determine its "Lover Profile."</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>The Vetting</h3>
+                    <p>We run candidates through our Lint-Free Lounge to test for durability, softness, and emotional availability (stretch).</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>The Union</h3>
+                    <p>Your sock is matched. We ship the new couple back to you in a velvet box, ready for a lifetime of walking together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="container">
+            <p>"After my partner disappeared into the dimension behind the washing machine, I thought I was destined to be a hand puppet. The Agency saved me."</p>
+            <cite>— Lefty (Cotton Blend), Matched in Chicago</cite>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <div class="center-text">
+                <h2>MEMBERSHIP TIERS</h2>
+                <p>Invest in your drawer's future.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>The Casual Dater</h3>
+                    <span class="price">$9.99</span>
+                    <p>Standard Cotton Matching</p>
+                    <p>Color Coordination</p>
+                    <a href="#" class="btn">Select</a>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>The Power Couple</h3>
+                    <span class="price">$19.99</span>
+                    <p>Cross-Fabric Experiments</p>
+                    <p>"No Bunching" Warranty</p>
+                    <a href="#" class="btn btn-accent">Most Popular</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Bespoke Union</h3>
+                    <span class="price">$49.99</span>
+                    <p>Celebrity Sock Matching</p>
+                    <p>Luxury Detergent Included</p>
+                    <a href="#" class="btn">Select</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 The Sock Matchmaking Agency. All Rights Reserved.</p>
+            <p style="font-size: 0.7rem; margin-top: 10px;">Warning: We are not responsible if matched socks elope to the space behind the dryer.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Smooth Scroll for the "Begin Matching" button
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
